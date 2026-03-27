@@ -1,0 +1,272 @@
+{
+  "manufacturer": "York",
+  "manufacturer_slug": "york",
+  "brand_family": [
+    "York",
+    "Luxaire",
+    "Coleman",
+    "Champion"
+  ],
+  "last_updated": "2026-03-27",
+  "equipment_types": [
+    {
+      "type": "gas_furnace",
+      "type_display": "Gas Furnace",
+      "series": [
+        {
+          "series_id": "YORK_LP9C",
+          "series_name": "LP9C / Luxaire Acclimate Series",
+          "platform_notes": "98% AFUE modulating, Johnson Controls Comfort Control board",
+          "code_type": "LED_BLINK_COLOR",
+          "applicable_models": [
+            "LP9C036B08MP11C",
+            "LP9C060B12MP13C",
+            "LP9C080B16MP13C",
+            "LP9C100C20MP13C",
+            "LP9C120C20MP17C"
+          ],
+          "applicable_brand_variants": [
+            "York YP9C (same platform)",
+            "Coleman EC9C (same platform)"
+          ],
+          "error_codes": [
+            {
+              "code_id": "YORK_LP9C_1AMBERFLASH",
+              "code_display": "1 Amber Flash",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Watchguard lockout \u2014 system has locked out after repeated ignition failures",
+              "severity": "HARD_LOCKOUT",
+              "probable_causes": [
+                "Gas supply failure or low gas pressure",
+                "Faulty or contaminated igniter",
+                "Flame sensor coated with oxidation \u2014 requires cleaning",
+                "Gas valve not opening"
+              ],
+              "corrective_actions": [
+                "Check gas supply pressure at unit (min 4.5\" WC inlet)",
+                "Clean flame sensor rod with fine steel wool",
+                "Verify igniter glows orange/white \u2014 replace if cracked or weak glow",
+                "Cycle power to reset watchguard lockout"
+              ],
+              "reset_method": "Power cycle (24V disconnect)",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "34"
+            },
+            {
+              "code_id": "YORK_LP9C_2AMBERFLASHES",
+              "code_display": "2 Amber Flashes",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Pressure switch or draft safeguard open \u2014 inducer proving circuit not satisfied",
+              "severity": "HARD_LOCKOUT",
+              "probable_causes": [
+                "Blocked condensate drain (most common on LP9C)",
+                "Inducer motor not reaching required speed",
+                "Pressure switch hose collapsed or disconnected",
+                "Vent or intake pipe restriction or blockage"
+              ],
+              "corrective_actions": [
+                "Clear condensate trap \u2014 blow out with nitrogen if needed",
+                "Verify inducer motor amps against nameplate rating",
+                "Inspect pressure switch hose connections at both ends",
+                "Check vent terminations for ice, debris, or bird nest blockage"
+              ],
+              "reset_method": "Power cycle (24V off, wait 30 sec, on)",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "34"
+            },
+            {
+              "code_id": "YORK_LP9C_3AMBERFLASHES",
+              "code_display": "3 Amber Flashes",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Limit switch or rollout switch open \u2014 high temperature safety tripped",
+              "severity": "HARD_LOCKOUT",
+              "probable_causes": [
+                "Dirty or restrictive air filter reducing airflow",
+                "Blocked return air grilles or supply registers",
+                "Blower motor failure or capacitor failure",
+                "Cracked or separated heat exchanger causing flame rollout"
+              ],
+              "corrective_actions": [
+                "Replace air filter and verify adequate return air",
+                "Check all supply and return grilles are open and unobstructed",
+                "Verify blower motor amp draw and capacitor value",
+                "Inspect heat exchanger for cracks \u2014 CO test at heat exchanger"
+              ],
+              "reset_method": "Auto-reset after cool-down, or power cycle",
+              "safety_flags": [
+                "HEAT_EXCHANGER_INSPECTION_REQUIRED"
+              ],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "34"
+            },
+            {
+              "code_id": "YORK_LP9C_4AMBERFLASHES",
+              "code_display": "4 Amber Flashes",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Flame sensed with gas valve de-energized \u2014 flame signal detected when no call for heat",
+              "severity": "HARD_LOCKOUT",
+              "probable_causes": [
+                "Gas valve leaking through internally",
+                "Flame sensor circuit has current leakage to ground",
+                "Control board flame sense input fault",
+                "Residual flame from previous cycle not fully extinguished"
+              ],
+              "corrective_actions": [
+                "Verify gas valve closes completely \u2014 check with manometer downstream",
+                "Inspect flame sensor wiring for damaged insulation or grounds",
+                "Disconnect flame sensor lead \u2014 if code persists, replace control board",
+                "Check for gas valve seat contamination"
+              ],
+              "reset_method": "Power cycle (24V disconnect)",
+              "safety_flags": [
+                "GAS_LEAK_CHECK_REQUIRED"
+              ],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "35"
+            },
+            {
+              "code_id": "YORK_LP9C_5AMBERFLASHES",
+              "code_display": "5 Amber Flashes",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Low flame signal \u2014 flame sensor reading below minimum threshold during operation",
+              "severity": "SOFT_LOCKOUT",
+              "probable_causes": [
+                "Flame sensor rod coated with oxidation or carbon",
+                "Weak grounding path \u2014 poor chassis ground connection",
+                "Low gas pressure at manifold",
+                "Flame sensor positioned incorrectly in burner flame"
+              ],
+              "corrective_actions": [
+                "Clean flame sensor rod with fine steel wool or emery cloth",
+                "Verify chassis ground wire is tight and corrosion-free",
+                "Check manifold gas pressure (LP9C: 3.5\" WC natural gas)",
+                "Confirm flame sensor rod is fully in the flame envelope"
+              ],
+              "reset_method": "Auto-retry after 60 seconds",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "35"
+            },
+            {
+              "code_id": "YORK_LP9C_6AMBERFLASHES",
+              "code_display": "6 Amber Flashes",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Gas heating circuit lockout \u2014 multiple failed ignition attempts exhausted retry limit",
+              "severity": "HARD_LOCKOUT",
+              "probable_causes": [
+                "Igniter failure \u2014 no spark or hot surface not reaching ignition temperature",
+                "Gas valve operator coil open or shorted",
+                "Gas supply interrupted upstream of unit",
+                "Ignition control timing out before flame establishment"
+              ],
+              "corrective_actions": [
+                "Measure igniter resistance (hot surface: 40-200 ohms nominal)",
+                "Verify 24VAC at gas valve during call for heat",
+                "Confirm gas supply valve upstream is open and meter is on",
+                "Reset lockout and observe ignition sequence for timing"
+              ],
+              "reset_method": "Power cycle (24V disconnect, wait 30 sec)",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "35"
+            },
+            {
+              "code_id": "YORK_LP9C_1REDFLASH",
+              "code_display": "1 Red Flash",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Control board failure \u2014 internal board diagnostic has detected a fault",
+              "severity": "HARD_LOCKOUT",
+              "probable_causes": [
+                "Control board internal component failure",
+                "Power surge or voltage spike damage",
+                "Loose or corroded board connections",
+                "Board exposed to moisture or condensate"
+              ],
+              "corrective_actions": [
+                "Verify 24VAC and 120VAC supply to board within spec",
+                "Inspect board for visible burn marks, swollen capacitors, or corrosion",
+                "Check all board connector pins for tightness",
+                "Replace control board if fault persists after power cycle"
+              ],
+              "reset_method": "Power cycle \u2014 if code returns, board replacement required",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "35"
+            },
+            {
+              "code_id": "YORK_LP9C_2REDFLASHES",
+              "code_display": "2 Red Flashes",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Gas valve circuit fault \u2014 open or shorted gas valve circuit detected by control board",
+              "severity": "HARD_LOCKOUT",
+              "probable_causes": [
+                "Gas valve wiring disconnected or broken",
+                "Gas valve operator coil open circuit",
+                "Control board gas valve output transistor failure",
+                "Wiring harness damage between board and gas valve"
+              ],
+              "corrective_actions": [
+                "Measure gas valve coil resistance (typical: 30-60 ohms per coil)",
+                "Inspect wiring from control board to gas valve for damage",
+                "Verify connector at gas valve is fully seated",
+                "If wiring checks good, suspect control board gas valve driver"
+              ],
+              "reset_method": "Power cycle (24V disconnect)",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "36"
+            },
+            {
+              "code_id": "YORK_LP9C_STEADYAMBER",
+              "code_display": "Steady Amber",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Normal operation \u2014 system is running with no active fault codes",
+              "severity": "CONTINUOUS_OPERATION",
+              "probable_causes": [],
+              "corrective_actions": [],
+              "reset_method": "No reset needed \u2014 normal status indication",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "34"
+            },
+            {
+              "code_id": "YORK_LP9C_STEADYRED",
+              "code_display": "Steady Red",
+              "code_type": "LED_BLINK_COLOR",
+              "description": "Low stage heating call active \u2014 system is operating in low-fire mode",
+              "severity": "CONTINUOUS_OPERATION",
+              "probable_causes": [],
+              "corrective_actions": [],
+              "reset_method": "No reset needed \u2014 normal status indication",
+              "safety_flags": [],
+              "dsf_status": "VERIFIED",
+              "source_doc": "York LP9C Installation and Operation Manual",
+              "source_doc_number": "TT-YFG-LPYP9C-IOM-01",
+              "source_page": "34"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
